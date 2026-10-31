@@ -1,0 +1,1 @@
+{"name":"damyeon-site","private":true,"engines":{"node":">=22"},"scripts":{"test":"node --test tests/*.test.mjs"},"dependencies":{"fast-xml-parser":"^5.11.2","he":"^2.0.0"}}

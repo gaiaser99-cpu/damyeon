@@ -1,0 +1,5 @@
+.kakao-consult{position:fixed;right:24px;top:auto;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:999;display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:12px 18px;border-radius:999px;background:#fee500;color:#191919;font-family:Pretendardvariable,Arial,sans-serif;font-size:15px;font-weight:700;line-height:1.4;text-decoration:none;box-shadow:0 4px 16px #0003}
+.kakao-consult:hover{background:#f5dc00;color:#191919}.kakao-consult:focus-visible{outline:3px solid #191919;outline-offset:4px}.kakao-consult svg{width:23px;height:23px;flex-shrink:0}
+@media(max-width:479px){.kakao-consult{right:16px;padding:11px 15px;font-size:14px}}
+
+.kakao-footer-slot{display:flex;justify-content:flex-end;align-items:center;min-height:76px;padding:0 24px calc(20px + env(safe-area-inset-bottom,0px));box-sizing:border-box}.kakao-consult.is-docked{position:static}.kakao-footer-slot:has(.is-docked){height:auto}@media(max-width:479px){.kakao-footer-slot{padding-right:16px}}
